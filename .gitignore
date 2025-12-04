@@ -1,0 +1,12 @@
+# Airflow
+logs/
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
